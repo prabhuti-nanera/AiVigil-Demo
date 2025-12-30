@@ -1,0 +1,11 @@
+Assets\LockScreenLogo.scale-200.png
+Assets\SplashScreen.scale-200.png
+Assets\Square150x150Logo.scale-200.png
+Assets\Square44x44Logo.scale-200.png
+Assets\Square44x44Logo.targetsize-24_altform-unplated.png
+Assets\StoreLogo.png
+Assets\Wide310x150Logo.scale-200.png
+ml\face_recognition_runner.py
+ml\intruder_detection_runner.py
+ml\litter_detection_runner.py
+ml\litter.pt

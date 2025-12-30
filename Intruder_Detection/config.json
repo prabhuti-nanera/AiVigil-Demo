@@ -1,0 +1,15 @@
+{
+    "video_path": "/content/video_3_7min.mp4",
+    "output_root": "/content/recursive_output",
+    "frames_root": "/content/all_frames",
+    "temp_clear_old": true,
+    
+    "motion_threshold": 10000,
+    "resized_w": 640,
+    "resized_h": 360,
+
+    "model_path": "yolo11x.pt",
+
+    "person_folder": "person_frames",
+    "person_json": "person_events.json"
+}

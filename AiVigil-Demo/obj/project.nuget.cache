@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "m3EKVsvOdA8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LocalUser\\Desktop\\AiVigil-Desk\\AiVigil-Demo\\AiVigil.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.web.webview2\\1.0.3650.58\\microsoft.web.webview2.1.0.3650.58.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.26100.7175\\microsoft.windows.sdk.buildtools.10.0.26100.7175.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windows.sdk.buildtools.msix\\1.7.20250829.1\\microsoft.windows.sdk.buildtools.msix.1.7.20250829.1.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk\\1.8.251106002\\microsoft.windowsappsdk.1.8.251106002.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.ai\\1.8.39\\microsoft.windowsappsdk.ai.1.8.39.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.base\\1.8.250831001\\microsoft.windowsappsdk.base.1.8.250831001.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.dwrite\\1.8.25090401\\microsoft.windowsappsdk.dwrite.1.8.25090401.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.foundation\\1.8.251104000\\microsoft.windowsappsdk.foundation.1.8.251104000.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.interactiveexperiences\\1.8.251104001\\microsoft.windowsappsdk.interactiveexperiences.1.8.251104001.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.ml\\1.8.2109\\microsoft.windowsappsdk.ml.1.8.2109.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.runtime\\1.8.251106002\\microsoft.windowsappsdk.runtime.1.8.251106002.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.widgets\\1.8.250904007\\microsoft.windowsappsdk.widgets.1.8.250904007.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsappsdk.winui\\1.8.251105000\\microsoft.windowsappsdk.winui.1.8.251105000.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\10.0.0-rc.1.25451.107\\microsoft.netcore.app.runtime.win-x86.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.0-rc.1.25451.107\\microsoft.netcore.app.runtime.win-x64.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.netcore.app.runtime.win-arm64\\10.0.0-rc.1.25451.107\\microsoft.netcore.app.runtime.win-arm64.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\10.0.0-rc.1.25451.107\\microsoft.windowsdesktop.app.runtime.win-x86.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.0-rc.1.25451.107\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-arm64\\10.0.0-rc.1.25451.107\\microsoft.windowsdesktop.app.runtime.win-arm64.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\10.0.0-rc.1.25451.107\\microsoft.aspnetcore.app.runtime.win-x86.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.0-rc.1.25451.107\\microsoft.aspnetcore.app.runtime.win-x64.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-arm64\\10.0.0-rc.1.25451.107\\microsoft.aspnetcore.app.runtime.win-arm64.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\LocalUser\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}

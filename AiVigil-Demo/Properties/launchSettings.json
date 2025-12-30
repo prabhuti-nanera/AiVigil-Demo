@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AiVigil (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "AiVigil (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

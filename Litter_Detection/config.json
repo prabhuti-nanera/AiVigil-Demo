@@ -1,0 +1,24 @@
+{
+  "paths": {
+    "video_path": "/content/VID_20251218_212358.mp4",
+    "frames_folder": "/content/all_frames",
+    "final_results_dir": "/content/final_results",
+    "model_path": "litter.pt",
+    "benchmark_frame": "frame_00000.jpg"
+  },
+
+  "event_detection": {
+    "five_digit_threshold": 10000,
+    "max_gap_frames": 2,
+    "min_event_length": 5,
+    "max_event_length": 300,
+    "min_component_area": 800
+  },
+
+  "mog2": {
+    "history": 2,
+    "var_threshold": 30,
+    "event_history": 1,
+    "event_var_threshold": 25
+  }
+}

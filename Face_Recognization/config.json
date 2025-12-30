@@ -1,0 +1,13 @@
+{
+    "video_path": "path/to/video.mp4",
+    "ref_img_path": "path/to/reference.jpg",
+    "all_frames_dir": "all_frames",
+    "unique_frames_dir": "unique_frames",
+    "matched_frames_dir": "matched_frames",
+    "phash_threshold": 3,
+    "yolo_model": "yolov8n.pt",
+    "face_model": "buffalo_l",
+    "cosine_threshold": 0.32,
+    "max_threads": 4,
+    "output_json": "person_events.json"
+}
